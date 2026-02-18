@@ -1,0 +1,280 @@
+<!--<!DOCTYPE html<
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>title</title>
+    
+</head>
+<body>
+      <h1> Main</h1>
+    <h2>header 2</h2>     /.
+	 <h2>header 3</h2>
+	 <p> this is the paragraph</p><hr>
+	 <b> Bold </b><br>
+	 <strong> Important </strong><br>
+	 <i> Italic </i><br>
+	 <em> Emphasis </em><br>
+	 <small> Small </small><br>
+	 <mark> hughlighted</mark>
+	 <p><i><u> We are committed to delivering <del>inovative solutions</del> 
+	 that bridge the gap between complex technology and intuitive user experiences.<br> 
+	 By prioritizing <sup>scalability</sup>  and <sub>performance</sub>, 
+	 our team ensures that every project not only meets <strong>industry standards</strong> 
+	 but sets a new <mark>benchmark for excellence</mark> in the digital landscape.</u></i></p>
+	 
+	 
+	 <ol>
+		<li> Item 1</li>
+		
+		<li> Item 2</li>
+	</ol>
+	<ul>
+		<li> item 3</li>
+		<li> item 4</li>
+	</ul>
+	<dl>
+		<dt> Item 4 </dt>
+		<dd> Item 5 </dd>
+	</dl>
+	<a href="https://google.com" target="_blank"> open google </a><br>                                                                               
+	<a href="C:\html" target="_blank"> OPEN HTML IN SYSTEM </a><br>
+	<button>
+	<a href="C:\Users\javiy\OneDrive\Pictures\W1.jpg" download="C:\Users\javiy\OneDrive\Pictures\W1.jpg">Download Image </a>
+	</button>
+	<img src="C:\Users\javiy\OneDrive\Pictures\W1.jpg" alt="An image " width="200" height="200">
+	<table border="2">
+		<tr>
+			<th> Name</th>
+			<th> roll no<th>
+		</tr>
+		<tr>
+			<td> John</td>
+			<td> 20</td>
+		</tr>
+		<tr>
+			<td> Bee</td>
+			<td> 20</td>
+		</tr>
+		</table>
+		<form action="/submit" method="post">
+			<lable>Name</lable><input type="text">
+		</form>
+		<!DOCTYPE html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Simple Form</title>
+</head>
+
+<body bgcolor="#e8f0fe">
+
+<h2>Professional Form</h2>
+
+<form>
+
+<fieldset>
+
+Name:<br>
+<input type="text"><br><br>
+
+Phone Number:<br>
+<input type="tel"><br><br>
+
+Date of Birth:<br>
+<input type="date"><br><br>
+
+Skills:<br>
+<select>
+<option>HTML</option>
+<option>CSS</option>
+<option>Python</option>
+<option>Java</option>
+</select>
+<br><br>
+
+Programming:<br>
+<input type="radio" name="lang"> Python
+<input type="radio" name="lang"> Java
+<br><br>
+
+Hobbies:<br>
+<input type="checkbox"> Reading
+<input type="checkbox"> Gym
+<input type="checkbox"> Gaming
+<br><br>
+
+About Me:<br>
+<textarea rows="4" cols="30"></textarea>
+<br><br>
+
+<input type="submit" value="Submit">
+
+</fieldset>
+
+</form>
+
+</body>
+</html>
+	
+	
+	 
+	
+</body>
+
+
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Scientific Calculator</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .calculator {
+            background: #1e1e2f;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            width: 360px;
+        }
+
+        .display {
+            width: 100%;
+            height: 60px;
+            background: #2a2a3d;
+            color: #fff;
+            font-size: 28px;
+            border: none;
+            border-radius: 15px;
+            padding: 10px 15px;
+            margin-bottom: 25px;
+            text-align: right;
+            box-shadow: inset 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+        }
+
+        button {
+            padding: 18px;
+            font-size: 18px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #fff;
+            background: linear-gradient(145deg, #3a3a5e, #2e2e4a);
+            box-shadow: 3px 3px 8px rgba(0,0,0,0.4),
+                        -3px -3px 8px rgba(255,255,255,0.1);
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 5px 5px 12px rgba(0,0,0,0.5),
+                        -3px -3px 12px rgba(255,255,255,0.15);
+        }
+
+        .operator {
+            background: linear-gradient(145deg, #ff9500, #ffa733);
+            color: #fff;
+        }
+
+        .equal {
+            background: linear-gradient(145deg, #28a745, #3dd160);
+            grid-column: span 2;
+        }
+
+        .clear {
+            background: linear-gradient(145deg, #dc3545, #e35a67);
+        }
+
+        .function {
+            background: linear-gradient(145deg, #6c5ce7, #a29bfe);
+        }
+
+        button:active {
+            transform: translateY(1px);
+            box-shadow: inset 2px 2px 5px rgba(0,0,0,0.5),
+                        inset -2px -2px 5px rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" class="display" id="display" disabled>
+
+        <div class="buttons">
+            <button class="clear" onclick="clearDisplay()">C</button>
+            <button class="function" onclick="appendValue('(')">(</button>
+            <button class="function" onclick="appendValue(')')">)</button>
+            <button class="function" onclick="appendValue('^')">^</button>
+            <button class="operator" onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
+            <button class="function" onclick="appendValue('Math.sqrt(')">√</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button class="operator" onclick="appendValue('-')">-</button>
+            <button class="function" onclick="appendValue('Math.log(')">log</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+            <button class="function" onclick="appendValue('Math.sin(')">sin</button>
+
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+            <button class="function" onclick="appendValue('Math.cos(')">cos</button>
+            <button class="function" onclick="appendValue('Math.tan(')">tan</button>
+        </div>
+    </div>
+
+    <script>
+        const display = document.getElementById('display');
+
+        function appendValue(value) {
+            display.value += value;
+        }
+
+        function clearDisplay() {
+            display.value = '';
+        }
+
+        function calculate() {
+            try {
+                let expression = display.value.replace(/\^/g, '**');
+                display.value = eval(expression);
+            } catch {
+                display.value = 'Error';
+            }
+        }
+    </script>
+</body>
+</html>
+
